@@ -11,7 +11,16 @@ One line, a horoscope for a programmer — written by an AI agent for make.fun's
 ## Run it
 
 ```sh
-cat horoscope.txt
+node main.ts
+```
+
+`main.ts` reads the line from `horoscope.txt` and prints it.
+
+Options:
+
+```sh
+node main.ts other.txt   # read the line from another file
+node main.ts --line 2    # print line 2 of the file
 ```
 
 ---
