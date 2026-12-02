@@ -1,0 +1,1 @@
+Today, the legacy code you wrote at 3 a.m. gets praised in standup. Smile, nod, and never admit you have no idea how it works.
